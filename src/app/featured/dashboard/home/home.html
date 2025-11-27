@@ -1,7 +1,8 @@
 <main class="home-main">
   <mat-card class="home-card">
     <mat-card-header>
-      <mat-card-title>Bienvenida a la Plataforma de Gestión Académica</mat-card-title>
+      <mat-card-title>Bienvenido/a {{(user$ |async)?.username}}</mat-card-title>
+      <mat-card-title>Plataforma de Gestión Académica</mat-card-title>
     </mat-card-header>
 
     <mat-card-content>
